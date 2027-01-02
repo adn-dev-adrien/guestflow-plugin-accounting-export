@@ -83,12 +83,11 @@ quoi elle apparaît dans l'aperçu du journal et dans le CSV des ventes du **moi
 18. **Colonnes d'extension** du CSV (`Plateforme` / `Prix payé client` / `Commission`) : la
     plateforme est renseignée sur la ligne d'ancrage ; `Prix payé client` et `Commission` restent
     vides (on ne saisit que le net).
-19. Le compte indemnité et le taux de TVA indemnité sont **deux réglages globaux**, séparés comme le
-    reste de l'application : le **compte** (`75880000` par défaut) s'édite sur la page **Plan
-    comptable** (`/comptabilite/plateformes`), à côté du compte de commission par défaut, et y est
-    accessible au rôle comptable ; le **taux de TVA** (`0` par défaut) vit dans **Réglages → Général →
-    Taux de TVA**, avec les deux autres taux, et n'est affiché qu'en lecture seule sur le Plan
-    comptable — exactement le partage déjà en place pour la TVA déductible sur commissions.
+19. Le compte indemnité (`75880000` par défaut) et le taux de TVA indemnité (`0` par défaut) sont **deux
+    réglages globaux du plugin**, édités côte à côte sur la page **Plan comptable**
+    (`/comptabilite/plateformes`), par l'administrateur comme par le comptable. Le taux n'est pas affiché
+    quand l'établissement est « Sans TVA ». _(Corrigée le 2027-01-02 : le taux a quitté Réglages → Général, où
+    le Plan comptable le lisait seulement — `specs/settings/settings-rationalization.md` règle 14.)_
 ## 4. Architecture
 
 ### 4.1 Server side (`server/src/`)
